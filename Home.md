@@ -2,6 +2,11 @@
 
 ## [`latest`, `base`](https://github.com/Tiryoh/docker_ros-melodic-desktop/blob/master/base/Dockerfile)
 <!-- add base msg after this line -->
+* `f599eda212b4`
+    * uploaded on 2020-09-06T02:22+00:00
+        * https://github.com/Tiryoh/docker_ros-melodic-desktop/actions/runs/241219617
+    * snapshot
+        * [`base-20200906T0219`](https://hub.docker.com/layers/tiryoh/ros-melodic-desktop/base-20200906T0219/images/sha256-f599eda212b4c781d70af1f5b09b890a976c26d1f6af8ef8f207d9a98498807c)
 * `45872e8824cd`
     * uploaded on 2020-08-30T02:16+00:00
         * https://github.com/Tiryoh/docker_ros-melodic-desktop/actions/runs/230738655
