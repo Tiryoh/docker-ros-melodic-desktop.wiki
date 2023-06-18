@@ -1010,6 +1010,11 @@
 
 ## [`dev`, `devel`](https://github.com/Tiryoh/docker_ros-melodic-desktop/blob/master/devel/Dockerfile)
 <!-- add devel msg after this line -->
+* `4adc405015a2`
+    * uploaded on 2023-06-18T02:59+00:00
+        * https://github.com/Tiryoh/docker-ros-melodic-desktop/actions/runs/5301312796
+    * snapshot
+        * [`devel-20230618T0259`](https://hub.docker.com/r/tiryoh/ros-melodic-desktop/tags?page=1&name=devel-20230618T0259)
 * `b66dbcb6d865`
     * uploaded on 2023-06-11T03:03+00:00
         * https://github.com/Tiryoh/docker-ros-melodic-desktop/actions/runs/5233108869
